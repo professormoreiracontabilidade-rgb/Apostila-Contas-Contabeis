@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Listagem Estruturada de Contas - A4</title>
+<style>
+@page {
+  size: A4;
+  margin: 14mm 12mm 16mm 12mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #111111;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.cover {
+  text-align: center;
+  border: 2px solid #d7e3f5;
+  background: #f4f8ff;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 12px;
+  page-break-after: avoid;
+}
+
+.cover h1 {
+  margin: 0 0 8px;
+  color: #183b66;
+  font-size: 26px;
+}
+
+.cover p {
+  margin: 4px 0;
+  color: #333;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.chapter {
+  background: #edf5ff;
+  border: 1px solid #cfe1f7;
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin: 12px 0 8px;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.chapter h1 {
+  margin: 0;
+  color: #12365d;
+  font-size: 22px;
+  text-align: center;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d8e4ee;
+  border-left: 7px solid #9fc5e8;
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin: 8px 0;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.card h2 {
+  margin: 0 0 7px;
+  color: #0f2f4f;
+  font-size: 17px;
+}
+
+ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+li {
+  margin: 2px 0;
+  color: #111111;
+}
+
+.footer {
+  position: fixed;
+  bottom: 5mm;
+  left: 12mm;
+  right: 12mm;
+  text-align: center;
+  font-size: 11px;
+  color: #333;
+  border-top: 1px solid #d9e2ec;
+  padding-top: 4px;
+  background: white;
+}
+
+.print-note {
+  font-size: 12px;
+  color: #444;
+  text-align: center;
+  margin-top: 8px;
+}
+
+@media screen {
+  body {
+    background: #eef3f8;
+    padding: 20px 0;
+  }
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    background: white;
+    padding: 12mm;
+    box-shadow: 0 0 14px rgba(0,0,0,.12);
+  }
+}
+
+@media print {
+  .page {
+    width: auto;
+    padding: 0;
+  }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="cover">
+    <h1>LISTAGEM ESTRUTURADA DE CONTAS</h1>
+    <p>Material em formato A4 para impressão</p>
+    <p>FGV • Bacharel em Ciências Contábeis</p>
+  </div>
+
+  <section class="chapter"><h1>📘 ATIVO</h1></section><section class="chapter"><h1>🟢 ATIVO CIRCULANTE</h1></section><section class="card"><h2>💵 Caixa e Equivalentes de Caixa</h2><ul><li>Caixa</li>
+<li>Fundo Fixo</li>
+<li>Bancos Conta Movimento</li>
+<li>Aplicações de Liquidez Imediata</li></ul></section><section class="card"><h2>💰 Aplicações Financeiras</h2><ul><li>Aplicações disponíveis para venda</li>
+<li>Aplicações mantidas até o vencimento</li>
+<li>Aplicações avaliadas ao valor justo por meio do resultado</li>
+<li>Aplicações avaliadas pelo custo</li>
+<li>(-) Perda estimada para redução ao valor recuperável</li></ul></section><section class="card"><h2>👥 Clientes</h2><ul><li>Duplicatas a Receber</li>
+<li>(-) Perdas Estimadas com Créditos de Liquidação Duvidosa</li>
+<li>(-) Juros a Apropriar</li></ul></section><section class="card"><h2>👨‍💼 Créditos com Empregados</h2><ul><li>Adiantamento de Salários</li>
+<li>Adiantamento de Férias</li>
+<li>Adiantamento de 13º Salário</li>
+<li>Adiantamento a Empregados</li>
+<li>Empréstimos a Empregados</li></ul></section><section class="card"><h2>🤝 Créditos com Terceiros</h2><ul><li>Adiantamento a Terceiros</li></ul></section><section class="card"><h2>🏛 Créditos Fiscais e Tributários</h2><ul><li>ICMS a Recuperar</li>
+<li>IRRF a Recuperar</li>
+<li>PIS a Recuperar</li>
+<li>COFINS a Recuperar</li>
+<li>IRPJ a Recuperar</li>
+<li>CSLL a Recuperar</li>
+<li>IPI a Recuperar</li></ul></section><section class="card"><h2>📦 Estoques</h2><ul><li>Mercadorias para Revenda</li>
+<li>Matéria-Prima</li>
+<li>Insumos</li>
+<li>Material de Embalagem</li>
+<li>Produtos em Elaboração</li>
+<li>Produtos Acabados</li>
+<li>Almoxarifado</li>
+<li>Estoque em Poder de Terceiros</li>
+<li>Adiantamento a Fornecedores</li>
+<li>Adiantamento de Importação</li>
+<li>(-) Ajuste a Valor Presente</li>
+<li>(-) Perdas Estimadas para Redução ao Valor Realizável Líquido</li></ul></section><section class="card"><h2>🌱 Ativos Biológicos</h2><ul><li>Ativos Biológicos</li></ul></section><section class="card"><h2>📑 Despesas Pagas Antecipadamente</h2><ul><li>Prêmios de Seguros</li>
+<li>Aluguel Pago Antecipadamente</li>
+<li>Assinaturas a Apropriar</li>
+<li>Anuidades a Apropriar</li></ul></section><section class="card"><h2>🏷 Ativo Não Circulante Mantido para Venda</h2><ul><li>Ativo Não Circulante Mantido para Venda</li></ul></section><section class="chapter"><h1>🔵 ATIVO NÃO CIRCULANTE</h1></section><section class="chapter"><h1>📗 REALIZÁVEL A LONGO PRAZO</h1></section><section class="card"><h2>👥 Contas a Receber LP</h2><ul><li>Duplicatas a Receber LP</li>
+<li>(-) Perdas Estimadas LP</li>
+<li>(-) Juros a Apropriar LP</li></ul></section><section class="card"><h2>🏛 Créditos Tributários e Tributos Diferidos</h2><ul><li>ICMS Diferido</li>
+<li>IRPJ Diferido</li>
+<li>CSLL Diferida</li></ul></section><section class="card"><h2>👨‍👩‍👧 Créditos com Partes Relacionadas</h2><ul><li>Créditos com Empresas Coligadas</li>
+<li>Créditos com Empresas Controladas</li>
+<li>Dividendos Propostos a Receber</li></ul></section><section class="card"><h2>🌱 Ativos Biológicos LP</h2><ul><li>Ativos Biológicos LP</li></ul></section><section class="card"><h2>📑 Despesas Antecipadas LP</h2><ul><li>Despesas Pagas Antecipadamente LP</li></ul></section><section class="chapter"><h1>📘 INVESTIMENTOS</h1></section><section class="card"><h2>📈 Participações Societárias</h2><ul><li>Participações em Controladas</li>
+<li>Participações em Coligadas</li>
+<li>(-) Perdas Estimadas</li>
+<li>Mais-Valia</li>
+<li>Ágio</li></ul></section><section class="card"><h2>💹 Participações Avaliadas</h2><ul><li>Método do Custo</li>
+<li>Valor Justo</li></ul></section><section class="card"><h2>🏢 Propriedades para Investimento</h2><ul><li>Imóveis para Aluguel</li>
+<li>Arrendamento Operacional</li>
+<li>Imóveis para Valorização</li>
+<li>Imóveis para Definição Futura</li></ul></section><section class="chapter"><h1>🏭 IMOBILIZADO</h1></section><section class="card"><h2>🏢 Bens em Operação</h2><ul><li>Terrenos</li>
+<li>Edificações</li>
+<li>Instalações</li>
+<li>Computadores</li>
+<li>Máquinas</li>
+<li>Móveis</li>
+<li>Veículos</li></ul></section><section class="card"><h2>🚧 Imobilizado em Andamento</h2><ul><li>Obras em Andamento</li>
+<li>Instalações em Andamento</li>
+<li>Equipamentos em Andamento</li>
+<li>Adiantamentos a Fornecedores</li></ul></section><section class="card"><h2>➖ Contas Redutoras do Imobilizado</h2><ul><li>(-) Depreciação Acumulada</li>
+<li>(-) Exaustão Acumulada</li>
+<li>(-) Perdas Estimadas para Redução ao Valor Recuperável</li></ul></section><section class="card"><h2>💻 INTANGÍVEL</h2><ul><li>Patentes</li>
+<li>Direitos Autorais</li>
+<li>Software</li>
+<li>Intangível em Desenvolvimento</li>
+<li>(-) Amortização Acumulada</li>
+<li>(-) Perdas Estimadas para Redução ao Valor Recuperável</li></ul></section><section class="chapter"><h1>📕 PASSIVO</h1></section><section class="chapter"><h1>🔴 PASSIVO CIRCULANTE</h1></section><section class="card"><h2>🚚 Fornecedores</h2><ul><li>Fornecedores Nacionais</li>
+<li>Fornecedores Estrangeiros</li></ul></section><section class="card"><h2>👨‍💼 Salários e Encargos Sociais</h2><ul><li>Salários a Pagar</li>
+<li>Rescisões a Pagar</li>
+<li>Pró-Labore a Pagar</li>
+<li>Pensão Alimentícia a Pagar</li>
+<li>Férias a Pagar</li>
+<li>13º Salário a Pagar</li>
+<li>INSS a Recolher</li>
+<li>FGTS a Recolher</li>
+<li>Contribuição Sindical</li>
+<li>Contribuição Assistencial</li></ul></section><section class="card"><h2>🏛 Obrigações Fiscais</h2><ul><li>ICMS a Recolher</li>
+<li>ICMS ST a Recolher</li>
+<li>COFINS a Recolher</li>
+<li>PIS a Recolher</li>
+<li>ISS a Recolher</li>
+<li>ISS Retido a Recolher</li>
+<li>IRRF a Recolher</li>
+<li>IPI a Recolher</li>
+<li>IRPJ a Recolher</li>
+<li>CSLL a Recolher</li>
+<li>Parcelamento de Tributos CP</li></ul></section><section class="card"><h2>🏦 Empréstimos e Financiamentos</h2><ul><li>Empréstimos Bancários CP</li>
+<li>Financiamentos CP</li>
+<li>Duplicatas Descontadas</li>
+<li>(-) Encargos Financeiros a Transcorrer</li>
+<li>(-) Custos de Transação a Apropriar</li></ul></section><section class="card"><h2>📄 Debêntures</h2><ul><li>Debêntures CP</li>
+<li>Prêmio na Emissão de Debêntures</li>
+<li>(-) Encargos Financeiros a Transcorrer</li>
+<li>(-) Custos de Transação a Apropriar</li></ul></section><section class="card"><h2>📞 Contas a Pagar</h2><ul><li>Água a Pagar</li>
+<li>Luz a Pagar</li>
+<li>Telefonia a Pagar</li>
+<li>Internet a Pagar</li>
+<li>Comissões a Pagar</li></ul></section><section class="card"><h2>📦 Outras Obrigações</h2><ul><li>Adiantamento de Clientes</li>
+<li>Juros sobre Capital Próprio a Pagar</li>
+<li>Dividendos a Pagar</li></ul></section><section class="card"><h2>⚖ Provisões</h2><ul><li>Provisões Fiscais</li>
+<li>Provisões Previdenciárias</li>
+<li>Provisões Trabalhistas</li>
+<li>Provisões Cíveis</li>
+<li>Provisões para Benefícios a Empregados</li>
+<li>Provisões para Garantias</li>
+<li>Provisões para Reestruturação</li>
+<li>Provisões para Retirada de Ativos</li>
+<li>Provisões para Programas de Fidelidade</li>
+<li>Provisões para Contratos Onerosos</li>
+<li>(-) Encargos a Apropriar</li></ul></section><section class="chapter"><h1>🟣 PASSIVO NÃO CIRCULANTE</h1></section><section class="card"><h2>🏦 Empréstimos e Financiamentos LP</h2><ul><li>Empréstimos Bancários LP</li>
+<li>Financiamentos LP</li>
+<li>Parcelamentos LP</li>
+<li>(-) Encargos Financeiros a Transcorrer</li>
+<li>(-) Custos de Transação a Apropriar</li></ul></section><section class="card"><h2>📄 Debêntures LP</h2><ul><li>Debêntures LP</li>
+<li>Prêmio na Emissão de Debêntures</li>
+<li>(-) Encargos Financeiros a Transcorrer</li>
+<li>(-) Custos de Transação a Apropriar</li></ul></section><section class="card"><h2>⚖ Provisões LP</h2><ul><li>Provisões Trabalhistas LP</li>
+<li>Provisões Previdenciárias LP</li>
+<li>Provisões Fiscais LP</li>
+<li>Provisões Cíveis LP</li>
+<li>Provisões para Garantias LP</li>
+<li>Provisões para Reestruturação LP</li>
+<li>Provisões para Retirada de Ativos LP</li></ul></section><section class="card"><h2>🏛 Tributos Diferidos</h2><ul><li>IRPJ Diferido</li>
+<li>CSLL Diferida</li></ul></section><section class="chapter"><h1>🟡 PATRIMÔNIO LÍQUIDO</h1></section><section class="card"><h2>💰 Capital Social</h2><ul><li>Capital Subscrito</li>
+<li>(-) Capital a Integralizar</li></ul></section><section class="card"><h2>💎 Reservas de Capital</h2><ul><li>Ágio na Emissão de Ações</li>
+<li>Reserva Especial para Ágio na Incorporação</li>
+<li>(-) Gastos na Emissão de Títulos Patrimoniais</li></ul></section><section class="card"><h2>📈 Reservas de Lucro</h2><ul><li>Reserva Legal</li>
+<li>Reserva Estatutária</li>
+<li>Reserva para Contingências</li>
+<li>Reserva de Lucros a Realizar</li>
+<li>Reserva para Expansão</li>
+<li>Reserva de Incentivos Fiscais</li>
+<li>Reserva Especial para Dividendo Obrigatório Não Distribuído</li></ul></section><section class="card"><h2>📉 Lucros ou Prejuízos Acumulados</h2><ul><li>Lucros Acumulados</li>
+<li>Prejuízos Acumulados</li>
+<li>Ajustes de Exercícios Anteriores</li></ul></section><section class="card"><h2>💵 Dividendos</h2><ul><li>Dividendo Adicional Proposto</li></ul></section><section class="card"><h2>🧾 Ações em Tesouraria</h2><ul><li>(-) Ações de Emissão Própria em Tesouraria</li></ul></section><section class="card"><h2>🌎 Outros Resultados Abrangentes</h2><ul><li>Ajustes de Avaliação Patrimonial</li>
+<li>(-) Tributos sobre Ajuste de Avaliação Patrimonial</li>
+<li>Ajustes Acumulados de Conversão</li></ul></section><section class="card"><h2>👥 Participação dos Não Controladores</h2><ul><li>Participação dos Não Controladores</li></ul></section><section class="chapter"><h1>📙 RESULTADO</h1></section><section class="chapter"><h1>🟢 RECEITAS E DEDUÇÕES</h1></section><section class="card"><h2>💰 Faturamento de Produtos</h2><ul><li>Faturamento Bruto de Produtos</li>
+<li>(-) IPI sobre Produtos</li></ul></section><section class="card"><h2>🛒 Receita Bruta</h2><ul><li>Receita de Vendas</li>
+<li>Receita de Serviços</li></ul></section><section class="card"><h2>🏛 Tributos sobre Vendas</h2><ul><li>PIS sobre Faturamento</li>
+<li>COFINS sobre Faturamento</li>
+<li>ICMS sobre Vendas</li>
+<li>ISS sobre Serviços</li></ul></section><section class="card"><h2>↩ Ajustes da Receita</h2><ul><li>Abatimentos sobre Vendas</li>
+<li>Descontos Incondicionais</li>
+<li>Vendas Canceladas</li>
+<li>Devoluções Prováveis</li>
+<li>Provisão para Garantia</li>
+<li>Garantias Pós-Entrega</li></ul></section><section class="card"><h2>⏳ Ajuste a Valor Presente</h2><ul><li>Ajuste a Valor Presente</li></ul></section><section class="card"><h2>🟠 CUSTOS</h2><ul><li>CMV</li>
+<li>CSP</li>
+<li>CPV</li>
+<li>Custos das Devoluções Prováveis</li></ul></section><section class="chapter"><h1>🔴 DESPESAS OPERACIONAIS</h1></section><section class="card"><h2>👨‍💼 Despesas com Pessoal</h2><ul><li>Salários</li>
+<li>Horas Extras</li>
+<li>Aviso Prévio</li>
+<li>Férias</li>
+<li>13º Salário</li>
+<li>INSS</li>
+<li>FGTS</li>
+<li>Assistência Médica</li>
+<li>Vale-Transporte</li>
+<li>Pró-Labore</li></ul></section><section class="card"><h2>📢 Despesas Comerciais</h2><ul><li>Comissões sobre Vendas</li>
+<li>Material de Mostruário</li>
+<li>Material de Embalagem</li>
+<li>Propaganda</li>
+<li>Brindes</li>
+<li>Viagens</li>
+<li>Perdas Estimadas com Clientes</li></ul></section><section class="card"><h2>🏢 Ocupação</h2><ul><li>Aluguéis</li>
+<li>Condomínio</li>
+<li>Manutenção Predial</li>
+<li>Depreciação</li>
+<li>Amortização</li></ul></section><section class="card"><h2>🔌 Utilidades e Serviços</h2><ul><li>Energia Elétrica</li>
+<li>Água e Esgoto</li>
+<li>Correios</li>
+<li>Internet</li>
+<li>Telefonia</li>
+<li>Vigilância</li>
+<li>Fretes</li>
+<li>Combustíveis</li>
+<li>Assinaturas</li>
+<li>Licença de Software</li>
+<li>Custas Processuais</li></ul></section><section class="card"><h2>🧾 Despesas Tributárias</h2><ul><li>IPTU</li>
+<li>IOF</li>
+<li>Taxas</li>
+<li>Multas</li>
+<li>Outros Tributos</li></ul></section><section class="chapter"><h1>💲 RESULTADO FINANCEIRO</h1></section><section class="card"><h2>📉 Despesas Financeiras</h2><ul><li>Variação Cambial</li>
+<li>Juros</li>
+<li>SELIC</li>
+<li>Multas Financeiras</li></ul></section><section class="card"><h2>🏦 Despesas Financeiras Gerais</h2><ul><li>Despesas Bancárias</li>
+<li>Taxa de Cartão</li>
+<li>Descontos Concedidos</li></ul></section><section class="card"><h2>📈 Receitas Financeiras</h2><ul><li>Receita de Aplicação Financeira</li>
+<li>Juros Recebidos</li>
+<li>SELIC Ativa</li>
+<li>Descontos Obtidos</li></ul></section><section class="card"><h2>🧮 TRIBUTOS SOBRE O LUCRO</h2><ul><li>IRPJ Corrente</li>
+<li>CSLL Corrente</li>
+<li>IRPJ Diferido</li>
+<li>CSLL Diferida</li></ul></section><section class="card"><h2>🔚 OPERAÇÕES DESCONTINUADAS</h2><ul><li>Receitas de Operações Descontinuadas</li>
+<li>Despesas de Operações Descontinuadas</li>
+<li>Tributos sobre Operações Descontinuadas</li></ul></section>
+
+  <div class="footer">
+    Curso de Contabilidade Professor Moreira • WhatsApp (61) 98532-3574
+  </div>
+</div>
+</body>
+</html>
